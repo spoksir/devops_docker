@@ -1,0 +1,1 @@
+devops_docker git:(main) docker run -d -p 8080:8080 web-server
